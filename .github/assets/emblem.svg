@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Recorder</title>
+  <defs>
+    <clipPath id="shape"><rect width="96" height="96" rx="24"/></clipPath>
+    <linearGradient id="base" x1="0" x2=".45" y2="1"><stop stop-color="#ffb477"/><stop offset=".62" stop-color="#ef4776"/><stop offset="1" stop-color="#ad216b"/></linearGradient>
+    <linearGradient id="paper" x1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e8ddff"/></linearGradient>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="96" height="96" fill="url(#base)"/>
+    <circle cx="48" cy="48" r="36" fill="#821e53" fill-opacity=".24" stroke="white" stroke-opacity=".23" stroke-width="2"/>
+    <path d="M19 45v6M29 36v23M39 24v47M49 39v18M59 28v39M69 38v19M79 45v6" stroke="#fff9ec" stroke-linecap="round" stroke-width="6"/>
+    <circle cx="73" cy="72" r="11" fill="#fff4e1"/><circle cx="73" cy="72" r="6" fill="#e63359"/>
+  
+    <rect x="1" y="1" width="94" height="94" rx="23" stroke="#ffffff" stroke-opacity=".25" stroke-width="2" fill="none"/>
+  </g>
+</svg>

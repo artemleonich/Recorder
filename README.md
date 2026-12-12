@@ -1,18 +1,12 @@
-<p align="center">
-  <a href=".github/assets/light/mark.svg#gh-light-mode-only"><img src=".github/assets/light/mark.svg" width="40" height="40" alt="Recorder" /></a><a href=".github/assets/mark.svg#gh-dark-mode-only"><img src=".github/assets/mark.svg" width="40" height="40" alt="Recorder" /></a>
-</p>
+<p align="center"><img src=".github/assets/emblem.svg" width="72" height="72" alt=""></p>
 
 <h1 align="center">Recorder</h1>
 
-<p align="center"><strong>Запишите мысль. Найдите её в тексте.</strong></p>
+<p align="center">Диктофон для iOS с поиском по голосовым заметкам. Распознаёт речь на устройстве с помощью <a href="https://github.com/argmaxinc/WhisperKit">WhisperKit</a> и позволяет редактировать текст.</p>
 
-<p align="center">
-  <a href=".github/assets/light/stack.svg#gh-light-mode-only"><img src=".github/assets/light/stack.svg" height="28" alt="Swift · SwiftUI · WhisperKit" /></a><a href=".github/assets/stack.svg#gh-dark-mode-only"><img src=".github/assets/stack.svg" height="28" alt="Swift · SwiftUI · WhisperKit" /></a>
-</p>
+<p align="center"><a href=".github/assets/light/stack.svg#gh-light-mode-only"><img src=".github/assets/light/stack.svg" height="28" alt="Swift · SwiftUI · WhisperKit" /></a><a href=".github/assets/stack.svg#gh-dark-mode-only"><img src=".github/assets/stack.svg" height="28" alt="Swift · SwiftUI · WhisperKit" /></a></p>
 
-iOS-приложение для голосовых заметок: запись аудио, локальная транскрипция через [WhisperKit](https://github.com/argmaxinc/WhisperKit), поиск и редактирование заметок.
-
-[Запуск](#запуск) · [Архитектура](#архитектура) · [Поддержка](Support.md) · [Конфиденциальность](PrivacyPolicy.md) · [English](#english)
+<p align="center"><a href="#запуск">Запуск</a> &nbsp;·&nbsp; <a href="Recorder/Transcription/WhisperTranscriptionEngine.swift">Распознавание</a> &nbsp;·&nbsp; <a href="#архитектура">Архитектура</a> &nbsp;·&nbsp; <a href="Support.md">Поддержка</a> &nbsp;·&nbsp; <a href="PrivacyPolicy.md">Конфиденциальность</a> &nbsp;·&nbsp; <a href="#english">English</a></p>
 
 ## Дизайн интерфейса
 
