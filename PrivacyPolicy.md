@@ -1,6 +1,6 @@
 # Dictofon Privacy Policy / Политика конфиденциальности
 
-Last updated / Обновлено: 25 October 2026 / 25 октября 2026 года
+Last updated / Обновлено: 14 December 2026 / 14 декабря 2026 года
 
 ## English
 
@@ -12,13 +12,19 @@ Dictofon is a voice recorder and transcription app developed by Artem Leonov. Th
 
 The app stores recordings and imported audio, transcripts, translations, titles, folders, tags, bookmarks, speaker labels and settings to provide its features. These are stored on your device. Dictofon does not require a separate account and contains no advertising, tracking or third-party analytics service. The developer does not receive or sell your recordings, transcripts or other app content through normal use of the app.
 
-Saved recordings are transcribed on your iPhone or iPad with models bundled in the app: GigaAM-v3 for Russian speech and Parakeet for the other supported languages. An optional Whisper model, downloaded only when you ask for it (see “Permissions and sharing”), recognizes further languages, also on the device. Optional Apple speech recognition and live transcription use Apple's on-device speech framework on supported devices and languages. Apple speech models may require a download before use. Audio is not sent to a Dictofon server or third-party transcription service for recognition. Apple Watch recordings transfer to the paired iPhone for transcription; the Watch does not run the bundled transcription models.
+Saved recordings are transcribed on your iPhone or iPad with models bundled in the app: GigaAM v4 for Russian speech in version 3.2.0 (GigaAM v3 in 3.1.8) and Parakeet for the other supported languages. An optional Whisper model, downloaded only when you ask for it (see “Permissions and sharing”), recognizes further languages, also on the device. Optional Apple speech recognition and live transcription use Apple's on-device speech framework on supported devices and languages. Apple speech models may require a download before use. Audio is not sent to a Dictofon server or third-party transcription service for recognition. Apple Watch recordings transfer to the paired iPhone for transcription; the Watch does not run the bundled transcription models.
 
 Translation and supported Apple Intelligence text actions use Apple's on-device frameworks. They may require compatible hardware, enabled system features and downloaded language or model assets. Basic text cleanup runs locally. Speaker labels and timing information, where available, are processed locally and stored with the note; they are not uploaded to a developer-operated voice identification service. Downloading system assets, using iCloud or sharing content requires a network connection as applicable.
 
+#### Voice Keyboard on iPhone and iPad (Dictofon 3.2.0 and later)
+
+Voice dictation uses Allow Full Access so Dictofon and its keyboard can exchange phrases and microphone controls on this device. The keyboard uses nearby text to place spaces and undo the last insertion. It does not send your typing to a server. Space, Delete and Return also work without Full Access.
+
+When you start the keyboard microphone in Dictofon, speech is recognized on the device and the keyboard delivers the text to the active input field. Recent dictations are available for up to ten minutes. If you tap Save in Dictations, only the text is kept on the device in a file excluded from backups and iCloud synchronization. You can delete saved text in Dictations or through Clear All Data. The keyboard does not save your ordinary keystrokes.
+
 #### Optional iCloud synchronization
 
-When iCloud is available and enabled for Dictofon in your device settings, note content and metadata synchronize through your personal CloudKit private database. Recordings and associated timing files synchronize through your personal iCloud Documents storage. This transfers content to Apple's services and your own devices using the same Apple Account. The developer cannot browse your private iCloud recordings or notes.
+When iCloud is available and enabled for Dictofon in your device settings, notes and replacement dictionary entries sync through your private CloudKit database. Recordings and associated timing files synchronize through your personal iCloud Documents storage. This transfers content to Apple's services and your own devices using the same Apple Account. The developer cannot browse your private iCloud recordings or notes.
 
 You can manage Dictofon's iCloud access in iOS Settings → your name → iCloud. Turning off synchronization does not automatically erase content already stored in iCloud. Apple's processing, account controls and service retention are described in [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
@@ -104,13 +110,19 @@ Dictofon — приложение для записи и расшифровки 
 
 Для работы приложения на устройстве сохраняются записи и импортированное аудио, расшифровки, переводы, названия, папки, теги, закладки, обозначения говорящих и настройки. Отдельный аккаунт Dictofon не нужен. В приложении нет рекламы, трекеров или сторонней аналитики. При обычном использовании разработчик не получает и не продаёт ваши записи, тексты или другое содержимое приложения.
 
-Сохранённые записи расшифровываются на iPhone или iPad встроенными моделями: GigaAM-v3 для русской речи и Parakeet для остальных языков. Необязательная модель Whisper, которая скачивается только по вашей просьбе (см. «Разрешения и передача содержимого»), распознаёт другие языки — тоже на устройстве. Дополнительное распознавание Apple и расшифровка во время записи используют системную обработку на устройстве при поддержке выбранного языка и устройства. Перед использованием может потребоваться загрузка речевых моделей Apple. Аудио не передаётся на сервер Dictofon или стороннему сервису распознавания. Записи Apple Watch передаются для расшифровки на сопряжённый iPhone; встроенная модель распознавания на часах не запускается.
+Сохранённые записи расшифровываются на iPhone или iPad встроенными моделями: GigaAM v4 для русской речи в версии 3.2.0 (GigaAM v3 в 3.1.8) и Parakeet для остальных языков. Необязательная модель Whisper, которая скачивается только по вашей просьбе (см. «Разрешения и передача содержимого»), распознаёт другие языки — тоже на устройстве. Дополнительное распознавание Apple и расшифровка во время записи используют системную обработку на устройстве при поддержке выбранного языка и устройства. Перед использованием может потребоваться загрузка речевых моделей Apple. Аудио не передаётся на сервер Dictofon или стороннему сервису распознавания. Записи Apple Watch передаются для расшифровки на сопряжённый iPhone; встроенная модель распознавания на часах не запускается.
 
 Перевод и доступные действия Apple Intelligence с текстом выполняются локальными системными средствами Apple. Для них могут понадобиться совместимое устройство, включённые системные функции и загруженные языковые пакеты или модели. Простая очистка текста работает локально. Обозначения говорящих и временные отметки, когда они доступны, обрабатываются на устройстве и сохраняются с заметкой; сервису идентификации голосов разработчика они не передаются. Для загрузки системных ресурсов, iCloud и отправки содержимого может понадобиться интернет.
 
+#### Голосовая клавиатура на iPhone и iPad (Диктофон 3.2.0 и новее)
+
+Для диктовки нужен «Полный доступ». С его помощью Диктофон и клавиатура обмениваются фразами и командами микрофона на устройстве. Клавиатура учитывает текст рядом с курсором, чтобы расставить пробелы и отменить последнюю вставку. Вводимый текст на сервер не отправляется. Пробел, удаление и ввод новой строки работают и без «Полного доступа».
+
+При запуске микрофона клавиатуры в Диктофоне речь распознаётся на устройстве, а клавиатура передаёт текст в текущее поле ввода. Недавние диктовки доступны до десяти минут. Если нажать «Сохранить» в разделе «Диктовки», текст останется на устройстве в файле, исключённом из резервного копирования и синхронизации iCloud. Сохранённый текст можно удалить в «Диктовках» или через очистку всех данных. Клавиатура не сохраняет обычные нажатия клавиш.
+
 #### Синхронизация через iCloud
 
-Если iCloud доступен и разрешён для Dictofon в настройках устройства, содержимое и данные заметок синхронизируются в вашей личной закрытой базе CloudKit. Аудиозаписи и связанные файлы временных отметок синхронизируются через ваше хранилище iCloud Documents. Содержимое передаётся сервисам Apple и вашим устройствам с тем же Аккаунтом Apple. Разработчик не может просматривать ваши личные записи и заметки в iCloud.
+Если iCloud доступен и разрешён для Dictofon в настройках устройства, заметки и словарь замен синхронизируются через вашу личную базу CloudKit. Аудиозаписи и связанные файлы временных отметок синхронизируются через ваше хранилище iCloud Documents. Содержимое передаётся сервисам Apple и вашим устройствам с тем же Аккаунтом Apple. Разработчик не может просматривать ваши личные записи и заметки в iCloud.
 
 Доступ к iCloud можно изменить в Настройках iOS → ваше имя → iCloud. Отключение синхронизации само по себе не удаляет уже сохранённые облачные данные. Обработка данных Apple, управление аккаунтом и сроки хранения сервисов описаны в [политике конфиденциальности Apple](https://www.apple.com/legal/privacy/).
 
